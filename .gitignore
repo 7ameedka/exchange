@@ -1,0 +1,57 @@
+# ========= بيانات المستخدم — ممنوع رفعها إطلاقاً =========
+# قاعدة بيانات الزبائن والديون والحوالات
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.enc
+sarafa.db
+sarafa.db.enc
+sarafa_bb.db
+
+# اعتمادات Google Drive (OAuth) — سرية بالكامل
+credentials.json
+token.json
+*.pickle
+client_secret*.json
+
+# نسخ احتياطية وتصديرات قد تحوي أسماء زبائن
+backup/
+backups/
+*.bak
+*.xlsx
+*.csv
+*.pdf
+sync.log
+*.log
+
+# هوية المكتب (شعار وختم رسمي)
+logo.png
+stamp.png
+
+# ========= مخرجات البناء =========
+build/
+dist/
+installer_output/
+*.exe
+*.msi
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ========= بيئات وأدوات =========
+.venv/
+venv/
+env/
+.env
+.env.*
+.idea/
+.vscode/
+*.zip
+
+# ========= ويندوز/OneDrive =========
+Thumbs.db
+desktop.ini
+~$*
